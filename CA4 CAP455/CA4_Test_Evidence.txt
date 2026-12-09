@@ -1,0 +1,369 @@
+CA4 - Verified sample test session
+Compiler: g++ 14.2.0, C++17, -Wall -Wextra -pedantic.
+Compilation succeeded. Checks: CRUD, duplicate and negative price, invalid menu, missing ID, sorting, counts, cancelled deletion, CSV, backup, OOP demo and restart.
+Tests executed in an isolated Linux environment, not on the student laptop.
+
+INPUT:
+1
+101
+Campus Truck
+Gate 2
+Sandwich
+90
+A
+1
+102
+Spice Truck
+Gate 1
+Momos
+50
+C
+1
+101
+Duplicate
+Gate 2
+Tea
+10
+A
+1
+103
+Bad Truck
+Gate 2
+Tea
+-1
+A
+abc
+3
+999
+7
+8
+4
+101
+Y
+101
+Campus Truck
+Gate 2
+Sandwich
+100
+A
+5
+102
+N
+5
+102
+Y
+9
+10
+6
+11
+
+OUTPUT:
+
+===== FOOD TRUCK PLANNER CA4 =====
+1. Add Food Truck
+2. Display All Food Trucks
+3. Search Food Truck
+4. Update Food Truck
+5. Delete Food Truck
+6. OOP Concept Demo
+7. Sort by Price
+8. Active Trucks and Count
+9. Export CSV
+10. Backup Data
+11. Exit
+Enter choice: Enter Truck ID: Enter Truck Name: Enter Location: Enter Menu Item: Enter Price: Enter Status (A/C): Record saved successfully.
+
+===== FOOD TRUCK PLANNER CA4 =====
+1. Add Food Truck
+2. Display All Food Trucks
+3. Search Food Truck
+4. Update Food Truck
+5. Delete Food Truck
+6. OOP Concept Demo
+7. Sort by Price
+8. Active Trucks and Count
+9. Export CSV
+10. Backup Data
+11. Exit
+Enter choice: Enter Truck ID: Enter Truck Name: Enter Location: Enter Menu Item: Enter Price: Enter Status (A/C): Record saved successfully.
+
+===== FOOD TRUCK PLANNER CA4 =====
+1. Add Food Truck
+2. Display All Food Trucks
+3. Search Food Truck
+4. Update Food Truck
+5. Delete Food Truck
+6. OOP Concept Demo
+7. Sort by Price
+8. Active Trucks and Count
+9. Export CSV
+10. Backup Data
+11. Exit
+Enter choice: Enter Truck ID: Enter Truck Name: Enter Location: Enter Menu Item: Enter Price: Enter Status (A/C): Error: Duplicate ID. Record not added.
+
+===== FOOD TRUCK PLANNER CA4 =====
+1. Add Food Truck
+2. Display All Food Trucks
+3. Search Food Truck
+4. Update Food Truck
+5. Delete Food Truck
+6. OOP Concept Demo
+7. Sort by Price
+8. Active Trucks and Count
+9. Export CSV
+10. Backup Data
+11. Exit
+Enter choice: Enter Truck ID: Enter Truck Name: Enter Location: Enter Menu Item: Enter Price: Enter Status (A/C): Error: Invalid truck details.
+
+===== FOOD TRUCK PLANNER CA4 =====
+1. Add Food Truck
+2. Display All Food Trucks
+3. Search Food Truck
+4. Update Food Truck
+5. Delete Food Truck
+6. OOP Concept Demo
+7. Sort by Price
+8. Active Trucks and Count
+9. Export CSV
+10. Backup Data
+11. Exit
+Enter choice: Error: Invalid input.
+
+===== FOOD TRUCK PLANNER CA4 =====
+1. Add Food Truck
+2. Display All Food Trucks
+3. Search Food Truck
+4. Update Food Truck
+5. Delete Food Truck
+6. OOP Concept Demo
+7. Sort by Price
+8. Active Trucks and Count
+9. Export CSV
+10. Backup Data
+11. Exit
+Enter choice: Enter Truck ID to search: Error: Record not found.
+
+===== FOOD TRUCK PLANNER CA4 =====
+1. Add Food Truck
+2. Display All Food Trucks
+3. Search Food Truck
+4. Update Food Truck
+5. Delete Food Truck
+6. OOP Concept Demo
+7. Sort by Price
+8. Active Trucks and Count
+9. Export CSV
+10. Backup Data
+11. Exit
+Enter choice: Trucks sorted by price (low to high):
+ID: 102, Name: Spice Truck, Location: Gate 1, Menu: Momos, Price: 50, Status: C
+ID: 101, Name: Campus Truck, Location: Gate 2, Menu: Sandwich, Price: 90, Status: A
+
+===== FOOD TRUCK PLANNER CA4 =====
+1. Add Food Truck
+2. Display All Food Trucks
+3. Search Food Truck
+4. Update Food Truck
+5. Delete Food Truck
+6. OOP Concept Demo
+7. Sort by Price
+8. Active Trucks and Count
+9. Export CSV
+10. Backup Data
+11. Exit
+Enter choice: Total trucks: 2
+Active trucks: 1
+Closed trucks: 1
+ID: 101, Name: Campus Truck, Location: Gate 2, Menu: Sandwich, Price: 90, Status: A
+
+===== FOOD TRUCK PLANNER CA4 =====
+1. Add Food Truck
+2. Display All Food Trucks
+3. Search Food Truck
+4. Update Food Truck
+5. Delete Food Truck
+6. OOP Concept Demo
+7. Sort by Price
+8. Active Trucks and Count
+9. Export CSV
+10. Backup Data
+11. Exit
+Enter choice: Enter Truck ID to update: Current record:
+ID: 101, Name: Campus Truck, Location: Gate 2, Menu: Sandwich, Price: 90, Status: A
+Confirm update (Y/N): Enter replacement details (same ID required):
+Enter Truck ID: Enter Truck Name: Enter Location: Enter Menu Item: Enter Price: Enter Status (A/C): Record updated successfully.
+
+===== FOOD TRUCK PLANNER CA4 =====
+1. Add Food Truck
+2. Display All Food Trucks
+3. Search Food Truck
+4. Update Food Truck
+5. Delete Food Truck
+6. OOP Concept Demo
+7. Sort by Price
+8. Active Trucks and Count
+9. Export CSV
+10. Backup Data
+11. Exit
+Enter choice: Enter Truck ID to delete: Record to delete:
+ID: 102, Name: Spice Truck, Location: Gate 1, Menu: Momos, Price: 50, Status: C
+Confirm DELETE (Y/N): Delete cancelled.
+
+===== FOOD TRUCK PLANNER CA4 =====
+1. Add Food Truck
+2. Display All Food Trucks
+3. Search Food Truck
+4. Update Food Truck
+5. Delete Food Truck
+6. OOP Concept Demo
+7. Sort by Price
+8. Active Trucks and Count
+9. Export CSV
+10. Backup Data
+11. Exit
+Enter choice: Enter Truck ID to delete: Record to delete:
+ID: 102, Name: Spice Truck, Location: Gate 1, Menu: Momos, Price: 50, Status: C
+Confirm DELETE (Y/N): Record deleted successfully.
+
+===== FOOD TRUCK PLANNER CA4 =====
+1. Add Food Truck
+2. Display All Food Trucks
+3. Search Food Truck
+4. Update Food Truck
+5. Delete Food Truck
+6. OOP Concept Demo
+7. Sort by Price
+8. Active Trucks and Count
+9. Export CSV
+10. Backup Data
+11. Exit
+Enter choice: CSV exported to foodtruck.csv.
+
+===== FOOD TRUCK PLANNER CA4 =====
+1. Add Food Truck
+2. Display All Food Trucks
+3. Search Food Truck
+4. Update Food Truck
+5. Delete Food Truck
+6. OOP Concept Demo
+7. Sort by Price
+8. Active Trucks and Count
+9. Export CSV
+10. Backup Data
+11. Exit
+Enter choice: Backup saved to foodtruck_backup.dat.
+
+===== FOOD TRUCK PLANNER CA4 =====
+1. Add Food Truck
+2. Display All Food Trucks
+3. Search Food Truck
+4. Update Food Truck
+5. Delete Food Truck
+6. OOP Concept Demo
+7. Sort by Price
+8. Active Trucks and Count
+9. Export CSV
+10. Backup Data
+11. Exit
+Enter choice: Virtual display through base pointer:
+[Vegetarian truck]
+ID: 700
+Name: Sample Truck
+Location: Campus
+Menu: Sandwich
+Price: 50
+Status: A
+Second derived class:
+[Non-vegetarian truck]
+ID: 700
+Name: Sample Truck
+Location: Campus
+Menu: Sandwich
+Price: 50
+Status: A
+Veg class:
+[Vegetarian truck]
+ID: 700
+Name: Sample Truck
+Location: Campus
+Menu: Sandwich
+Price: 50
+Status: A
+<< operator: ID: 700, Name: Sample Truck, Location: Campus, Menu: Sandwich, Price: 50, Status: A
+== operator (sample/copy): 1
+< operator (sample/sample+10): 1
++ operator (price + 10): ID: 700, Name: Sample Truck, Location: Campus, Menu: Sandwich, Price: 60, Status: A
+Type conversion FoodTruck to int: 700
+>> operator is used when adding/updating records.
+
+===== FOOD TRUCK PLANNER CA4 =====
+1. Add Food Truck
+2. Display All Food Trucks
+3. Search Food Truck
+4. Update Food Truck
+5. Delete Food Truck
+6. OOP Concept Demo
+7. Sort by Price
+8. Active Trucks and Count
+9. Export CSV
+10. Backup Data
+11. Exit
+Enter choice: Program closed.
+
+RESTART INPUT:
+3
+101
+3
+102
+11
+
+RESTART OUTPUT:
+
+===== FOOD TRUCK PLANNER CA4 =====
+1. Add Food Truck
+2. Display All Food Trucks
+3. Search Food Truck
+4. Update Food Truck
+5. Delete Food Truck
+6. OOP Concept Demo
+7. Sort by Price
+8. Active Trucks and Count
+9. Export CSV
+10. Backup Data
+11. Exit
+Enter choice: Enter Truck ID to search: ID: 101
+Name: Campus Truck
+Location: Gate 2
+Menu: Sandwich
+Price: 100
+Status: A
+
+===== FOOD TRUCK PLANNER CA4 =====
+1. Add Food Truck
+2. Display All Food Trucks
+3. Search Food Truck
+4. Update Food Truck
+5. Delete Food Truck
+6. OOP Concept Demo
+7. Sort by Price
+8. Active Trucks and Count
+9. Export CSV
+10. Backup Data
+11. Exit
+Enter choice: Enter Truck ID to search: Error: Record not found.
+
+===== FOOD TRUCK PLANNER CA4 =====
+1. Add Food Truck
+2. Display All Food Trucks
+3. Search Food Truck
+4. Update Food Truck
+5. Delete Food Truck
+6. OOP Concept Demo
+7. Sort by Price
+8. Active Trucks and Count
+9. Export CSV
+10. Backup Data
+11. Exit
+Enter choice: Program closed.
+
+CSV and binary backup contents checked successfully.
